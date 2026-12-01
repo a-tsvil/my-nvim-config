@@ -34,6 +34,7 @@ Plug('ray-x/lsp_signature.nvim')
 Plug('folke/todo-comments.nvim')
 
 Plug('folke/tokyonight.nvim', { branch = 'main' })
+Plug('Mofiqul/dracula.nvim')
 Plug('morhetz/gruvbox')
 Plug('EdenEast/nightfox.nvim')
 Plug('arcticicestudio/nord-vim')
